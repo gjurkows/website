@@ -12,6 +12,8 @@
   /* Roles */
   --bg: var(--base);
   --fg: var(--text);
+  --muted: var(--subtext0);
+  --accent: var(--green);
 }
 
 *,
@@ -37,6 +39,16 @@ body {
 main {
   width: 100%;
   max-width: 60ch;
+}
+
+.prompt {
+  color: var(--muted);
+}
+
+.prompt::before {
+  content: "❯ ";
+  content: "❯ " / "";
+  color: var(--accent);
 }
 
 kbd {
