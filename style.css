@@ -1,20 +1,27 @@
 :root {
-    /* Palette: Catppuccin Macchiato */
-    --base: #24273a;
-    --text: #cad3f5;
-    --subtext0: #a5adcb;
-    --overlay0: #6e738d;
-    --green: #a6da95;
-    --mauve: #c6a0f6;
-    --blue: #8aadf4;
-    --rosewater: #f4dbd6;
+  /* Palette: Catppuccin Macchiato */
+  --base: #24273a;
+  --text: #cad3f5;
+  --subtext0: #a5adcb;
+  --overlay0: #6e738d;
+  --green: #a6da95;
+  --mauve: #c6a0f6;
+  --blue: #8aadf4;
+  --rosewater: #f4dbd6;
 
-    /* Roles */
-    --bg: var(--base);
-    --fg: var(--text);
+  /* Roles */
+  --bg: var(--base);
+  --fg: var(--text);
 }
 
 body {
-    background-color: var(--bg);
-    color: var(--fg);
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family:
+    ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  line-height: 1.6;
+}
+
+kbd {
+  font-family: inherit;
 }
