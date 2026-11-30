@@ -17,6 +17,7 @@
   --link-underline: var(--overlay0);
   --link-hover: var(--blue);
   --cursor: var(--rosewater);
+  --tagline: var(--mauve);
 }
 
 *,
@@ -52,6 +53,10 @@ main {
   content: "❯ ";
   content: "❯ " / "";
   color: var(--accent);
+}
+
+.tagline {
+  color: var(--tagline);
 }
 
 kbd {
