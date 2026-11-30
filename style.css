@@ -46,6 +46,7 @@ main {
 }
 
 .prompt {
+  margin: 0;
   color: var(--muted);
 }
 
@@ -55,7 +56,14 @@ main {
   color: var(--accent);
 }
 
+h1 {
+  margin: 0.25rem 0 0;
+  font-size: 1.75rem;
+  font-weight: normal;
+}
+
 .tagline {
+  margin: 0 0 2rem;
   color: var(--tagline);
 }
 
@@ -76,6 +84,7 @@ dt {
 
 dd {
   margin: 0;
+  overflow-wrap: anywhere;
 }
 
 a {
@@ -113,5 +122,18 @@ a:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .cursor {
     animation: none;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 0.9375rem;
+  }
+  dl {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  dd {
+    margin-bottom: 0.5rem;
   }
 }
