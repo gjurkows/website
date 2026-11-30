@@ -23,11 +23,20 @@
 body {
   margin: 0;
   padding: 1.5rem;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: var(--bg);
   color: var(--fg);
   font-family:
     ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   line-height: 1.6;
+}
+
+main {
+  width: 100%;
+  max-width: 60ch;
 }
 
 kbd {
