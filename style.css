@@ -14,7 +14,15 @@
   --fg: var(--text);
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
+  margin: 0;
+  padding: 1.5rem;
   background-color: var(--bg);
   color: var(--fg);
   font-family:
@@ -24,4 +32,8 @@ body {
 
 kbd {
   font-family: inherit;
+}
+
+dd {
+  margin: 0;
 }
