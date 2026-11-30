@@ -55,6 +55,17 @@ kbd {
   font-family: inherit;
 }
 
+dl {
+  margin: 0.25rem 0 2rem;
+  display: grid;
+  grid-template-columns: 10ch 1fr;
+  gap: 0.25rem 1rem;
+}
+
+dt {
+  color: var(--muted);
+}
+
 dd {
   margin: 0;
 }
