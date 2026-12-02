@@ -1,15 +1,15 @@
 :root {
   color-scheme: light dark;
 
-  /* Palette: Catppuccin Macchiato */
-  --base: #24273a;
-  --text: #cad3f5;
-  --subtext0: #a5adcb;
-  --overlay0: #6e738d;
-  --green: #a6da95;
-  --mauve: #c6a0f6;
-  --blue: #8aadf4;
-  --rosewater: #f4dbd6;
+  /* Palette: Catppuccin Latte, Macchiato */
+  --base: light-dark(#eff1f5, #24273a);
+  --text: light-dark(#4c4f69, #cad3f5);
+  --subtext0: light-dark(#6c6f85, #a5adcb);
+  --overlay0: light-dark(#9ca0b0, #6e738d);
+  --green: light-dark(#40a02b, #a6da95);
+  --mauve: light-dark(#8839ef, #c6a0f6);
+  --blue: light-dark(#1e66f5, #8aadf4);
+  --rosewater: light-dark(#dc8a78, #f4dbd6);
 
   /* Roles */
   --bg: var(--base);
@@ -22,18 +22,11 @@
   --tagline: var(--mauve);
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    /* Palette: Catppuccin Latte */
-    --base: #eff1f5;
-    --text: #4c4f69;
-    --subtext0: #6c6f85;
-    --overlay0: #9ca0b0;
-    --green: #40a02b;
-    --mauve: #8839ef;
-    --blue: #1e66f5;
-    --rosewater: #dc8a78;
-  }
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 *,
