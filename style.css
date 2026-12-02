@@ -20,6 +20,20 @@
   --tagline: var(--mauve);
 }
 
+@media (prefers-color-scheme: light) {
+  :root {
+    /* Palette: Catppuccin Latte */
+    --base: #eff1f5;
+    --text: #4c4f69;
+    --subtext0: #6c6f85;
+    --overlay0: #9ca0b0;
+    --green: #40a02b;
+    --mauve: #8839ef;
+    --blue: #1e66f5;
+    --rosewater: #dc8a78;
+  }
+}
+
 *,
 *::before,
 *::after {
