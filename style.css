@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light dark;
+
   /* Palette: Catppuccin Macchiato */
   --base: #24273a;
   --text: #cad3f5;
