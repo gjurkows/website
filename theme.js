@@ -33,3 +33,5 @@ themeToggle.addEventListener("click", () => {
     // storage blocked: the switch still works, it just won't remember
   }
 });
+
+themeToggle.hidden = false;
