@@ -2,6 +2,7 @@ const STORAGE_KEY = "theme"; // must match the key in the inline script in index
 
 const html = document.documentElement;
 const themeToggle = document.querySelector(".theme-toggle");
+const themeStatus = document.querySelector(".theme-status");
 
 function systemTheme() {
   return window.matchMedia("(prefers-color-scheme: light)").matches
@@ -27,6 +28,7 @@ updateButton(theme);
 themeToggle.addEventListener("click", () => {
   theme = theme === "dark" ? "light" : "dark";
   applyTheme(theme);
+  themeStatus.textContent = `${theme} theme on`;
   try {
     localStorage.setItem(STORAGE_KEY, theme);
   } catch {
