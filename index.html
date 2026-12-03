@@ -9,6 +9,16 @@
     />
     <meta name="color-scheme" content="light dark" />
     <title>Gustaw Jurkowski | Software Developer</title>
+    <script>
+      try {
+        const savedTheme = localStorage.getItem("theme"); // key must match STORAGE_KEY in theme.js
+        if (savedTheme) {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch {
+        // storage blocked: follow the system
+      }
+    </script>
     <link rel="stylesheet" href="style.css" />
     <script src="theme.js" defer></script>
   </head>

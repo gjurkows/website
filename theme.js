@@ -1,4 +1,4 @@
-const STORAGE_KEY = "theme";
+const STORAGE_KEY = "theme"; // must match the key in the inline script in index.html
 
 const html = document.documentElement;
 const themeToggle = document.querySelector(".theme-toggle");
@@ -21,19 +21,8 @@ function applyTheme(theme) {
   updateButton(theme);
 }
 
-let theme = null;
-try {
-  theme = localStorage.getItem(STORAGE_KEY);
-} catch {
-  // storage blocked; nothing saved, follow the system
-}
-
-if (theme) {
-  applyTheme(theme);
-} else {
-  theme = systemTheme();
-  updateButton(theme);
-}
+let theme = html.dataset.theme || systemTheme();
+updateButton(theme);
 
 themeToggle.addEventListener("click", () => {
   theme = theme === "dark" ? "light" : "dark";
